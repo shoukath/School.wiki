@@ -1,1 +1,1 @@
-Welcome to the School wiki!
+# Welcome to the School wiki!
